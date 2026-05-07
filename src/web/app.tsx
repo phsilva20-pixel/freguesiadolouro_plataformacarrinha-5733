@@ -8,7 +8,7 @@ import CalendarPage from "./pages/Calendar";
 import AdminPage from "./pages/Admin";
 import Lookup from "./pages/Lookup";
 import Rules from "./pages/Rules";
-import { AgentFeedback, RunableBadge } from "@runablehq/website-runtime";
+import { AgentFeedback } from "@runablehq/website-runtime";
 
 function App() {
   return (
@@ -27,7 +27,7 @@ function App() {
         </ReservationsProvider>
       </ThemeProvider>
       {import.meta.env.DEV && <AgentFeedback />}
-      {<RunableBadge />}
+
     </Provider>
   );
 }
